@@ -1,0 +1,10 @@
+@base_url = http://localhost:3000
+
+### GET {{base_url}}/frutas
+GET {{base_url}}/frutas
+
+### GET {{base_url}}/frutas/1
+GET {{base_url}}/frutas/1
+
+### GET {{base_url}}/frutas/20
+GET {{base_url}}/frutas/20
